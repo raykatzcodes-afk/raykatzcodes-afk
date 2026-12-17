@@ -1,0 +1,28 @@
+### Raymond Katz
+
+Software engineer for **embedded systems, manufacturing automation, production data systems and test**. I build the
+software that gets hardware off the line: test and provisioning stations, equipment integration, production data
+and the tools operators use every shift.
+
+- **Geotab, 2020–2026.** Production software owner for the GO Anywhere asset-tracker family, including the GO Anywhere 2,
+  the first commercial IoT asset tracker shipping with **Starlink Direct-to-Cell**. My C# and Python test, programming and
+  provisioning systems have provisioned ~100K devices at contract manufacturers and on in-house lines. I've done on-site line
+  launches in Taiwan, trained operators and debugged live.
+- **REKTEK Labs LLC, founder.** Building a health-conscious smartphone for learning. The first apps are shipping now:
+  **Tabla** (backgammon for iPhone and iMessage, in TestFlight) and **REK** (fitness and nutrition, reads Bluetooth LE scales).
+- **B.S. Computer Science, Boston University.**
+
+#### Public work
+
+| Project | What it is |
+|---|---|
+| [q10-keyboard](https://github.com/raykatzcodes-afk/q10-keyboard) | C++ firmware that turns a BlackBerry Q10 keyboard into a USB or I2C keyboard on a Raspberry Pi Pico. Matrix scanning, debounce, ghost-key rejection, host-side tests. |
+| [cor-tcg](https://github.com/raykatzcodes-afk/cor-tcg) | Java RuneLite plugin: a trading-card game for the CoR clan with server-authoritative packs, animated reveals and an offline cache. |
+| [Runelite-Clan-Plugin](https://github.com/Nicholashuber/Runelite-Clan-Plugin) | The CoR clan plugin, distributed through the code-reviewed RuneLite Plugin Hub. I founded and led the project and built most of the plugin, including all of its animation. |
+
+#### Tools I use
+
+C# · Python · C/C++ · Swift · Java · SQL · Git and CI · STM32 (STM32U585RI), RP2040, Arduino, BeagleBone ·
+UART/I2C/GPIO/ADC · Bluetooth LE · oscilloscopes, multimeters, power measurement · soldering and fixture building
+
+Tampa, FL · open to relocation and onsite work

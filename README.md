@@ -16,6 +16,7 @@ and the tools operators use every shift.
 
 | Project | What it is |
 |---|---|
+| [gammon-gauntlet](https://github.com/raykatzcodes-afk/gammon-gauntlet) | Factory-line simulation with the plant systems around it: equipment talks SECS/GEM over HSMS to an MES on a MariaDB cluster with failover, with yield, defect Pareto and control-chart dashboards. React + Node/TypeScript, Docker, CI. In progress, AI-assisted. |
 | [q10-keyboard](https://github.com/raykatzcodes-afk/q10-keyboard) | C++ firmware that turns a BlackBerry Q10 keyboard into a USB or I2C keyboard on a Raspberry Pi Pico. Matrix scanning, debounce, ghost-key rejection, host-side tests. |
 | [cor-tcg](https://github.com/raykatzcodes-afk/cor-tcg) | Java RuneLite plugin: a trading-card game for the CoR clan with server-authoritative packs, animated reveals and an offline cache. |
 | [Runelite-Clan-Plugin](https://github.com/Nicholashuber/Runelite-Clan-Plugin) | The CoR clan plugin, distributed through the code-reviewed RuneLite Plugin Hub. I founded and led the project and built most of the plugin, including all of its animation. |

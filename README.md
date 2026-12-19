@@ -10,8 +10,11 @@ and the tools operators use every shift.
   launches in Taiwan, trained operators and debugged live.
 - **REKTEK Labs LLC, founder.** Building a health-conscious smartphone for learning. The first apps are shipping now:
   **Tabla** (backgammon for iPhone and iMessage, in TestFlight) and **REK** (fitness and nutrition, reads Bluetooth LE scales).
+  
 - **B.S. Computer Science, Boston University.**
-- **Boston University Head of IT (Economics Department) 2018-2019.**
+- **Boston University Head of IT (Economics Department) 2018-2019**
+- **Boston University Student Employee of the Year nominee 2018**
+- **Boston University SPARK Program**
 
 #### Public work
 

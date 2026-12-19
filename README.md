@@ -4,7 +4,7 @@ Software engineer for **embedded systems, manufacturing automation, production d
 software that gets hardware off the line: test and provisioning stations, equipment integration, production data
 and the tools operators use every shift.
 
-- **Geotab, 2020–2026.** Production software owner for the GO Anywhere asset-tracker family, including the GO Anywhere 2,
+- **Geotab, 2019–2026.** Production software owner for the GO Anywhere asset-tracker family, including the GO Anywhere 2,
   the first commercial IoT asset tracker shipping with **Starlink Direct-to-Cell**. My C# and Python test, programming and
   provisioning systems have provisioned ~100K devices at contract manufacturers and on in-house lines. I've done on-site line
   launches in Taiwan, trained operators and debugged live.

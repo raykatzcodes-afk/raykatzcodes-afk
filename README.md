@@ -9,7 +9,7 @@ and the tools operators use every shift.
   provisioning systems have provisioned ~100K devices at contract manufacturers and on in-house lines. I've done on-site line
   launches in Taiwan, trained operators and debugged live.
 - **REKTEK Labs LLC, founder.** Building a health-conscious smartphone for AI learning. The first apps are shipping now:
-  **Tabla** (backgammon for iPhone and iMessage, in TestFlight) and **REK** (fitness and nutrition, reads Bluetooth LE scales).
+  **Tabla** (backgammon for iPhone and iMessage) and **REK** (fitness and nutrition, reads Bluetooth LE scales).
   
 - **B.S. Computer Science, Boston University.**
 - **Boston University Head of IT (Economics Department) 2018-2019**

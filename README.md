@@ -16,7 +16,7 @@ and the tools operators use every shift.
 - **Boston University Student Employee of the Year nominee 2018**
 - **Boston University SPARK Program**
 
-- **Rune-Lite Developer**
+- **Rune-Lite Plugin Developer**
 
 #### Public work
 

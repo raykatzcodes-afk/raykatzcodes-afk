@@ -21,6 +21,10 @@ and the tools operators use every shift.
 
 - **Rune-Lite Plugin Developer**
 
+- **AYN THOR Developer Tools**
+
+- **GTA5/FiveM Mod Developer**
+
 #### Public work
 
 | Project | What it is |

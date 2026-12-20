@@ -40,4 +40,4 @@ and the tools operators use every shift.
 C# · Python · C/C++ · Swift · Java · SQL · Git and CI · STM32 (STM32U585RI), RP2040, Arduino, BeagleBone ·
 UART/I2C/GPIO/ADC · Bluetooth LE · oscilloscopes, multimeters, power measurement · soldering and fixture building
 
-Tampa, FL · open to relocation and onsite work
+Tampa, FL · open to relocation and onsite work · [LinkedIn](https://www.linkedin.com/in/raymond-katz/)

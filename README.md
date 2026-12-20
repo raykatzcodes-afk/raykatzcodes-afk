@@ -25,8 +25,8 @@ and the tools operators use every shift.
 
 | Project | What it is |
 |---|---|
-| [REKIH](https://github.com/raykatzcodes-afk/REKIH) | REKTEK IDE & Harness: a cross-platform Electron desktop app that runs Claude Code, Codex and any local Ollama model side by side with a browser, file explorer and code editor, in a layout that stays put. Includes its own tool-using agent for local models and a Windows installer. Long-term goal: secure multi-server AI cluster routing in a single environment. |
 | [gammon-gauntlet](https://github.com/raykatzcodes-afk/gammon-gauntlet) | Factory-line simulation with the plant systems around it: equipment talks SECS/GEM over HSMS to an MES on a MariaDB cluster with failover, with yield, defect Pareto and control-chart dashboards. React + Node/TypeScript, Docker, CI. In progress, AI-assisted. |
+| [REKIH](https://github.com/raykatzcodes-afk/REKIH) | REKTEK IDE & Harness: a cross-platform Electron desktop app that runs Claude Code, Codex and any local Ollama model side by side with a browser, file explorer and code editor, in a layout that stays put. Includes its own tool-using agent for local models and a Windows installer. Long-term goal: secure multi-server AI cluster routing in a single environment. |
 | [q10-keyboard](https://github.com/raykatzcodes-afk/q10-keyboard) | C++ firmware that turns a BlackBerry Q10 keyboard into a USB or I2C keyboard on a Raspberry Pi Pico. Matrix scanning, debounce, ghost-key rejection, host-side tests. |
 | [cor-tcg](https://github.com/raykatzcodes-afk/cor-tcg) | Java RuneLite plugin: a trading-card game for the CoR clan with server-authoritative packs, animated reveals and an offline cache. |
 | [Runelite-Clan-Plugin](https://github.com/Nicholashuber/Runelite-Clan-Plugin) | The CoR clan plugin, distributed through the code-reviewed RuneLite Plugin Hub. I founded and led the project and built most of the plugin, including all of its animation. |

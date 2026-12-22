@@ -29,6 +29,7 @@ and the tools operators use every shift.
 
 | Project | What it is |
 |---|---|
+| [rf-test-station](https://github.com/raykatzcodes-afk/rf-test-station) | Production test station for a made-up RF front-end module: board and end-of-line tests on two slots, results in a MariaDB-backed MES, SECS/GEM events to a factory host, yield and defect Pareto pages. Drives a real Nordic PPK2 or simulated instruments. C#/.NET 10, Blazor, Docker, CI. In progress, AI-assisted. |
 | [gammon-gauntlet](https://github.com/raykatzcodes-afk/gammon-gauntlet) | Factory-line simulation with the plant systems around it: equipment talks SECS/GEM over HSMS to an MES on a MariaDB cluster with failover, with yield, defect Pareto and control-chart dashboards. React + Node/TypeScript, Docker, CI. In progress, AI-assisted. |
 | [REKIH](https://github.com/raykatzcodes-afk/REKIH) | REKTEK IDE & Harness: a cross-platform Electron desktop app that runs Claude Code, Codex and any local Ollama model side by side with a browser, file explorer and code editor, in a layout that stays put. Includes its own tool-using agent for local models and a Windows installer. Long-term goal: secure multi-server AI cluster routing in a single environment. |
 | [q10-keyboard](https://github.com/raykatzcodes-afk/q10-keyboard) | C++ firmware that turns a BlackBerry Q10 keyboard into a USB or I2C keyboard on a Raspberry Pi Pico. Matrix scanning, debounce, ghost-key rejection, host-side tests. |
